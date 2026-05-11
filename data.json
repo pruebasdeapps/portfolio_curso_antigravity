@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "name": "Alumno C",
+    "description": "Especialista en marketing de contenidos interesado en la IA para automatizar tareas y mejorar resultados.",
+    "avatar": "avatar.png",
+    "github_url": "https://github.com/pruebasdeapps"
+  },
+  "github_projects": [
+    {
+      "id": "GH_01",
+      "title": "Escandallo KB",
+      "description": "Herramienta profesional para la gestión de escandallos y costes de producción.",
+      "url": "https://github.com/pruebasdeapps/escandallo-kb",
+      "tags": ["React", "Management", "Finance"]
+    },
+    {
+      "id": "GH_02",
+      "title": "Optimizador",
+      "description": "Herramienta de IA diseñada para mejorar el SEO y la calidad del contenido de marketing.",
+      "url": "https://github.com/pruebasdeapps/optimizador",
+      "tags": ["AI", "SEO", "Marketing"]
+    }
+  ],
+  "webs": [
+    {
+      "id": "WEB_01",
+      "title": "Estamos trabajando en esta web",
+      "description": "Módulo de despliegue en curso. Próximamente disponible.",
+      "url": "#",
+      "tags": ["Coming Soon", "Dev"]
+    },
+    {
+      "id": "WEB_02",
+      "title": "Estamos trabajando en esta web",
+      "description": "Sincronizando bases de datos y assets. Próximamente disponible.",
+      "url": "#",
+      "tags": ["Pending", "IA"]
+    }
+  ]
+}
